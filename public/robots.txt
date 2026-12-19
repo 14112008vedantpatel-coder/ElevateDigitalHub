@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace domain below with your verified production domain before launch
+Sitemap: https://your-verified-domain.com/sitemap.xml
